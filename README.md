@@ -40,10 +40,10 @@ If you use this repository in your research, please cite our paper:
   title        = {A Unified Formulation for Home Healthcare Routing and Scheduling Problems},
   author       = {Ceschia, Sara and Da Ros, Francesca and Di Gaspero, Luca and Mancini, Simona and Maniezzo, Vittorio and Montemanni, Roberto and Rosati, Roberto Maria and Schaerf, Andrea},
   journal      = {International Transactions in Operational Research},
-  year         = {2026},
-  volume       = {TBD},
-  number       = {TBD},
-  pages        = {1--43},
+  year         = {2027},
+  volume       = {34},
+  number       = {3},
+  pages        = {1580--1625},
   doi          = {10.1111/itor.70140},
   url          = {https://doi.org/10.1111/itor.70140}
 }
